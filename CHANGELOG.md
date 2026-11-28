@@ -4,6 +4,18 @@
 
 ## 简体中文
 
+### v0.1.0-beta.9 — 2026-11-29
+
+按 Cineon26 0.5.0（133）更新，涵盖自 129 以来的操作变化。
+
+- 增加黑白反转片与反转片片基确认流程，明确无片基时的处理方式和负片限制。
+- 重写 Color Balance、中性灰、深度校正的联动说明，按可调张数处理混合选区。
+- 补充参数复制后的模式限制，以及恢复本图独立校色的操作。
+- 增加后期白平衡、色温／色调和相关快捷键，保留用户手动设置。
+- 更新最近项目、原尺寸预览、缓存恢复和 HDR 标记说明，移除已过时的 129 专属故障提示。
+
+仍先导入与初步处理，保存后交给你检查打分，收到要求后再导出。
+
 ### v0.1.0-beta.8 — 2026-11-21
 
 按 Cineon26 0.5.0（129）更新，并重新整理 Skill 的入口与操作指引。
@@ -88,6 +100,18 @@
 - 提供 RAW Color Balance、3F 分帧、ICC 配置和导出缓存缺失时的操作提示。
 
 ## English
+
+### v0.1.0-beta.9 — 2026-11-29
+
+Update for Cineon26 0.5.0 (133), covering workflow changes since 129.
+
+- Add black-and-white slide selection and reversal-film base confirmation, including what to do when no film base is visible and the limits for negatives.
+- Rewrite the interaction between Color Balance, Neutral Gray, and Further Correction, using each control’s eligible count for mixed selections.
+- Explain mode-specific restrictions after copying parameters and how to return to independent processing.
+- Add post-processing White Balance, Temperature, Tint, and related shortcuts while preserving manual settings.
+- Update Recent Projects, native-detail previews, cache recovery, and HDR badge guidance; remove the outdated 129-specific failure note.
+
+The workflow remains: import and prepare, save for your review and ratings, then export when requested.
 
 ### v0.1.0-beta.8 — 2026-11-21
 
