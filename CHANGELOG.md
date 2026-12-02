@@ -4,6 +4,17 @@
 
 ## 简体中文
 
+### v1.0.0 — 2026-12-02
+
+面向 **Cineon26 1.0（134）** 彻底重构并优化 `cineon26-process` Skill 与文档结构，兼容 `~/.agents/skills/`（Antigravity、Codex、Cursor 等）、`~/.claude/skills/`（Claude Code）与 `$skill-installer`。
+
+- **模块化渐进加载结构**：精简 `SKILL.md` 为清晰的两阶段工作流路由与执行契约，将参考文档重组为四份专题手册（`catalog-and-shortcuts`、`import-and-strips`、`grading-and-recovery`、`save-and-export`），消除早期测试版累积的冗余与过时说明。
+- **完整目录与快捷操作参考**：补齐全部 51 款具名胶片（按两级品牌／媒体类型菜单排列）与 4 类未收录胶卷（共 55 个可选项）、12 种画幅、双语核心控件名称、常用快捷键及多选／单图作用范围对照。
+- **色彩管线与五步偏色排查**：整合自上而下的 CDCS 色彩管线说明、四处自动／魔法棒作用范围，以及「几何与片基（`G`/`N`）→ 色彩平衡（`B`）→ 中性灰吸管（`T`）→ 深度校正（`D`）→ 视情况补中性灰与影调」的五步排查流程；补充「保持白色齿孔」异常关闭时机与同卷同场景参数复用边界。
+- **全面对齐 1.0（134）功能**：涵盖 3F 彩负与 3F 反转片可选深度校正（及与中性灰的不同联动）、3F 合回再分帧后的基础调整、RGB 三色合成更换胶片后的自动重建与 HDR 导出恢复、平场边缘片夹遮挡兼容、HDR 双区直方图与模拟观片灯板及 SDR／HDR 两套独立参数、导出目录「授权并导出…」续权、项目关闭缓存整理，以及帮助菜单「Cineon26 使用教程」（`learn.cineon26.com`）。
+
+默认仍在初步处理并保存项目后交给你检查、打分，收到明确导出要求后再继续。
+
 ### v0.1.0-beta.9 — 2026-11-29
 
 按 Cineon26 0.5.0（133）更新，涵盖自 129 以来的操作变化。
@@ -100,6 +111,17 @@
 - 提供 RAW Color Balance、3F 分帧、ICC 配置和导出缓存缺失时的操作提示。
 
 ## English
+
+### v1.0.0 — 2026-12-02
+
+Ground-up refactoring of `cineon26-process` and its documentation for **Cineon26 1.0 (134)**, compatible with `~/.agents/skills/` (Antigravity, Codex, Cursor, etc.), `~/.claude/skills/` (Claude Code), and `$skill-installer`.
+
+- **Modular progressive-disclosure layout**: Distill `SKILL.md` into a concise two-phase router and execution contract, reorganizing detailed guidance into four focused reference modules (`catalog-and-shortcuts`, `import-and-strips`, `grading-and-recovery`, and `save-and-export`) while removing accumulated beta-era clutter.
+- **Complete catalog and shortcuts reference**: Add all 51 named film profiles (in 2-level Brand → Media Type menu order) plus 4 Unlisted Film types (55 options total), all 12 frame formats, bilingual UI labels, common keyboard shortcuts, and batch-selection vs. active-photo control scopes.
+- **CDCS pipeline and 5-step color-cast troubleshooting**: Document the top-to-bottom color pipeline, the exact scope of all four Auto buttons/wands, the 5-step cast ladder (`G`/`N` → `B` → `T` → `D` → optional Neutral Gray and tonal refinements), when to disable `Keep Perforations White`, and same-roll/same-scene rules for parameter reuse.
+- **Full Cineon26 1.0 (134) coverage**: Cover optional `Further Correction` (`D`) on color 3F negatives and 3F slides (with their distinct Neutral Gray linkages), Basic adjustments on 3F frames separated from joined strips, automatic rebuild and HDR export recovery after changing an RGB composite's film stock, flat-field edge-occlusion tolerance, SDR/HDR independent tonal parameter sets, the HDR simulated lightboard and dual-zone histogram, `Grant Access and Export…` folder renewal, project-close cache maintenance, and `Help → Cineon26 Online Tutorials` (`learn.cineon26.com`).
+
+The default workflow still prepares and saves the project for your review and ratings, exporting only after you ask.
 
 ### v0.1.0-beta.9 — 2026-11-29
 

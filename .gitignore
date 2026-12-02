@@ -9,6 +9,7 @@
 !/skills/cineon26-process/agents/
 !/skills/cineon26-process/agents/openai.yaml
 !/skills/cineon26-process/references/
-!/skills/cineon26-process/references/workflows.md
-!/skills/cineon26-process/references/recovery.md
-!/skills/cineon26-process/references/delivery.md
+!/skills/cineon26-process/references/catalog-and-shortcuts.md
+!/skills/cineon26-process/references/import-and-strips.md
+!/skills/cineon26-process/references/grading-and-recovery.md
+!/skills/cineon26-process/references/save-and-export.md
