@@ -31,7 +31,7 @@
 
 ### 给 Agent 授权
 
-1. 在助手客户端允许它在本机运行指定版本的 Cineon26。若有多个版本，请指明使用哪一个。助手会先核实工程 CLI 的帮助和胶卷目录。没有合适的版本时会说明原因，不会自动接管桌面。
+1. 在助手客户端允许它在本机运行指定版本的 Cineon26。若有多个版本，请指明使用哪一个。助手会先核对所选应用的版本号和构建号。如果你使用的是 Cineon26 1.0.2（140）或更早版本，助手会显示实际版本并提示你从原安装渠道更新 Cineon26。较新版本缺少所需命令时也会收到提示。助手会暂停处理，不会自动接管桌面。更新后回复「继续」，助手会重新检查版本和命令。
 2. 在工作区或文件选择器里授权助手读取原片、平场，并允许写入清单、项目、复核图和成片目录。Cineon26 的试用、购买和文件访问权限仍由 App 管理。命令里写了路径也可能需要你在 App 中授权该目录。遇到拒绝访问时，检查 **系统设置 → 隐私与安全 → [文件和文件夹](https://support.apple.com/zh-cn/guide/mac-help/mchld5a35146/mac)**，包括当前使用的移动硬盘。
 3. 接续已有项目时先保存，再在窗口里关闭这个项目。助手可以查询上次保存的状态，不能读取尚未保存的调整。批处理时让 Mac 保持唤醒。
 
@@ -137,7 +137,7 @@ You can also [download the ZIP](https://github.com/kehanXue/Cineon26-Skills/arch
 
 ### Give your agent access
 
-1. In your agent client, allow the agent to run the specified Cineon26 executable locally. If you have several builds, say which one to use. The agent checks the project CLI help and catalog first. If the CLI is missing, the agent reports the issue and leaves your desktop alone.
+1. In your agent client, allow the agent to run the specified Cineon26 executable locally. If you have several builds, say which one to use. The agent checks the version and build number of the app you selected. If you have Cineon26 1.0.2 (140) or earlier, or your build lacks a required command, the agent shows your actual version, pauses and asks you to update Cineon26 through the original installation channel. It won’t take over your desktop. After updating, say “Continue” so the agent can check the version and commands again.
 2. In the workspace or file picker, grant read access to originals and flat fields and write access to the manifest, project, review and export folders. Cineon26 still checks your license and its own file permissions. Even with an explicit path, you may need to select a folder in the app. If access fails, check **System Settings → Privacy & Security → [Files & Folders](https://support.apple.com/guide/mac-help/mchld5a35146/mac)**, including any external drive in use.
 3. Before resuming an existing project, save and close it in the window. The agent can check the last saved state. Unsaved edits are invisible to the CLI. Keep the Mac awake during processing.
 
