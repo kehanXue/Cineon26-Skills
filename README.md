@@ -13,7 +13,7 @@
 | 项目 | 需要准备什么 |
 | --- | --- |
 | Mac | Apple 芯片（M 系列），macOS 14 或更高版本，登录 Mac 桌面。 |
-| [Cineon26](https://cineon26.com/cn/#download) | 使用工程 CLI 支持 `review` 和 `color --review-key` 的版本，确认试用或买断授权有效。**1.0.2（140）不含这个入口**。安装 Skill 本身不会给旧版添加 CLI。 |
+| [Cineon26](https://cineon26.com/cn/) | 使用工程 CLI 支持 `review` 和 `color --review-key` 的版本，确认试用或买断授权有效。**1.0.2（140）不含这个入口**。安装 Skill 本身不会给旧版添加 CLI。 |
 | Agent | 能在本机运行指定的 Cineon26 命令、清点文件、写入任务清单、查看本地图片、等待处理并读取结果。普通批处理无需桌面控制、辅助功能或录屏权限。 |
 | 文件 | 准备原片和可写的项目、复核图及导出目录。平场校正可用匹配的空灯板 RAW。彩色哈苏 3F 扫描需要匹配的输入 ICC。 |
 
@@ -119,7 +119,7 @@ Give your AI agent a folder of originals. Tell it how to read the roll, film sto
 | Item | Requirements |
 | --- | --- |
 | Mac | Apple silicon (M series), macOS 14 or later and a signed-in desktop session. |
-| [Cineon26](https://cineon26.com/#download) | A build whose project CLI supports `review` and `color --review-key`, with an active trial or license. **1.0.2 (140) does not include this interface.** Installing the skill does not add it to an older app. |
+| [Cineon26](https://cineon26.com/) | A build whose project CLI supports `review` and `color --review-key`, with an active trial or license. **1.0.2 (140) does not include this interface.** Installing the skill does not add it to an older app. |
 | Agent | A client that can run the specified local Cineon26 executable, list files, write a job manifest, view local images, wait for completion and read results. Routine batches need no desktop control, Accessibility or screen recording permissions. |
 | Files | Originals and writable locations for the project, review images and exports. Supply matching RAW shots of the empty light panel for flat-field correction. Color Hasselblad 3F scans need the appropriate input ICC profile. |
 
