@@ -24,10 +24,10 @@
 在 Codex 中可以用这句话安装。
 
 ```text
-用 $skill-installer 安装 https://github.com/kehanXue/Cineon26-Skills/tree/main/skills/cineon26-process
+用 $skill-installer 安装 https://github.com/kehanXue/Cineon26-Skills/tree/v2.0.0/skills/cineon26-process
 ```
 
-也可[下载 ZIP](https://github.com/kehanXue/Cineon26-Skills/archive/refs/heads/main.zip)，解压后将整个 [cineon26-process](skills/cineon26-process) 文件夹放入客户端的 Skills 目录，如 `~/.agents/skills/` 或 Claude Code 的 `~/.claude/skills/`。更新时替换同名文件夹，只保留一份。必要时重启客户端。
+也可[下载 v2.0.0 ZIP](https://github.com/kehanXue/Cineon26-Skills/archive/refs/tags/v2.0.0.zip)，解压后将整个 [cineon26-process](skills/cineon26-process) 文件夹放入客户端的 Skills 目录，如 `~/.agents/skills/` 或 Claude Code 的 `~/.claude/skills/`。更新时替换同名文件夹，只保留一份。必要时重启客户端。
 
 ### 给 Agent 授权
 
@@ -130,10 +130,10 @@ Describe your job in plain language. The agent prepares the manifest. No separat
 To install with Codex, paste this request.
 
 ```text
-Use $skill-installer to install https://github.com/kehanXue/Cineon26-Skills/tree/main/skills/cineon26-process
+Use $skill-installer to install https://github.com/kehanXue/Cineon26-Skills/tree/v2.0.0/skills/cineon26-process
 ```
 
-You can also [download the ZIP](https://github.com/kehanXue/Cineon26-Skills/archive/refs/heads/main.zip). Extract it and copy the entire [cineon26-process](skills/cineon26-process) folder into your client’s skills directory, such as `~/.agents/skills/` or `~/.claude/skills/` for Claude Code. Replace the old folder when updating. Keep a single copy and restart the client if needed.
+You can also [download the v2.0.0 ZIP](https://github.com/kehanXue/Cineon26-Skills/archive/refs/tags/v2.0.0.zip). Extract it and copy the entire [cineon26-process](skills/cineon26-process) folder into your client’s skills directory, such as `~/.agents/skills/` or `~/.claude/skills/` for Claude Code. Replace the old folder when updating. Keep a single copy and restart the client if needed.
 
 ### Give your agent access
 

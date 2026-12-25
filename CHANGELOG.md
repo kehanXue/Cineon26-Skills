@@ -1,8 +1,12 @@
 # Cineon26 Skills
 
-## 未发布 · 工程 CLI
+## v2.0.0 · 工程 CLI
 
-- 默认用 Cineon26 工程 CLI 建项目、按卷导入、匹配平场、校色和导出。普通批处理无需控制桌面。1.0.2（140）尚不支持这一入口。
+**升级提示**
+
+需要支持 `review` 和 `color --review-key` 的 Cineon26。使用 1.0.2（140）或更早版本时，助手会显示实际版本号和构建号，提示更新并暂停。更新后回复「继续」即可重新检查。
+
+- 默认用 Cineon26 工程 CLI 建项目、按卷导入、匹配平场、校色和导出。普通批处理无需控制桌面。
 - 校色前主动查看 CLI 生成的带框预览，按需放大单张。只对确需修正的照片打开窗口，保存后重新复核。日常窗口操作不生成这些复核图。
 - 根据保存结果核对每张照片，任务中断后从未完成的步骤继续。只有需要授权、改框或精确选片等操作时才使用窗口。
 
@@ -13,9 +17,13 @@
 - 保存后可直接反馈或导出，无需先打分。已经指定导出要求时会连续完成并核对成片。
 - 移除旧版操作分支和重复手册。[早期更新记录](https://github.com/kehanXue/Cineon26-Skills/blob/v1.0.0/CHANGELOG.md)
 
-## Unreleased · Project CLI
+## v2.0.0 · Project CLI
 
-- Use the Cineon26 project CLI by default to create projects, import rolls, match flat fields, color photos and export. Routine batches need no desktop control. This requires a build with CLI support. Version 1.0.2 (140) lacks this interface.
+**Upgrade note**
+
+This release requires a Cineon26 build with `review` and `color --review-key`. On 1.0.2 (140) or earlier, the agent reports the installed version and build, asks you to update and pauses. Say “Continue” after updating to run the checks again.
+
+- Use the Cineon26 project CLI by default to create projects, import rolls, match flat fields, color photos and export. Routine batches need no desktop control.
 - Inspect annotated previews before coloring. Enlarge individual photos as needed. Open the editor to correct frames and check them again after saving. Routine editor use creates no extra review files.
 - Check saved results for each photo and resume unfinished work after interruptions. Use the window only for steps such as granting access, correcting frames or making precise selections.
 
