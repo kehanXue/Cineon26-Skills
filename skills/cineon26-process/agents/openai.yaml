@@ -1,4 +1,4 @@
 interface:
   display_name: "Cineon26 胶片批处理"
-  short_description: "用工程 CLI 按卷导入，逐张看图复核画面框和片基框，再校色导出"
-  default_prompt: "用 $cineon26-process 按目录名识别胶卷和画幅，匹配我指定的平场，用 CLI 新建项目，逐张看图复核画面框和片基框，确认后校色，保存后问我是否要调整或导出。"
+  short_description: "按卷导入，混拍同卷保留一个批次，逐张看图复核，再按选区校色和导出"
+  default_prompt: "用 $cineon26-process 按目录名识别胶卷和画幅，匹配指定平场，按卷导入。混拍保留在同一卷，逐张看图后分别校色，保存项目并报告例外。"

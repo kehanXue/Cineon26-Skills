@@ -1,5 +1,11 @@
 # Cineon26 Skills
 
+## v2.1.0 · 按卷导入与精确选片
+
+- 同卷混拍保留一个导入批次，白光、三色分别联合校色。待复核和失败项留在原卷。
+- 检查画面框时考虑检测缩放。遇到三色合成异常先检查通道和画面质量，区分合成受损、框偏移和未合成保留的原片。
+- 按所选应用实际支持的功能启用预检、精确选片和校色后复核。141、142 继续使用整批命令，精确选片时进入窗口。
+
 ## v2.0.0 · 工程 CLI
 
 **升级提示**
@@ -16,6 +22,12 @@
 - 确认同卷的照片可联合校色。完成后逐张核实结果，单列待复核的照片。
 - 保存后可直接反馈或导出，无需先打分。已经指定导出要求时会连续完成并核对成片。
 - 移除旧版操作分支和重复手册。[早期更新记录](https://github.com/kehanXue/Cineon26-Skills/blob/v1.0.0/CHANGELOG.md)
+
+## v2.1.0 · One batch per roll and precise selections
+
+- Keep white-light and tricolor photos in one import batch, then color each set separately. Review items and failed captures stay on the roll.
+- Respect the detection scale. Check channel quality before adjusting a frame and distinguish a damaged composite from a failed capture group.
+- Use preflight, explicit selections and saved color previews only when the selected app supports them. Builds 141 and 142 still use the editor for precise selections.
 
 ## v2.0.0 · Project CLI
 
